@@ -183,9 +183,6 @@ with open("matrix_multiplication.cu", "w") as file:
 <img width="725" height="325" alt="{07D06D94-511E-434F-9D97-4241DBF44A60}" src="https://github.com/user-attachments/assets/68972706-0d49-4040-9e01-156e43a493d1" />
 
 
-# RESULT:
-
-Thus, the matrix multiplication has been successfully implemented using the cuBLAS library in CUDA C, demonstrating the enhanced performance of GPU-based computation over CPU-based approaches.
 
 
 # RESULT:
